@@ -55,10 +55,10 @@ python bench/eval.py bench/cases_black.json /path/to/black     # real commits
 python bench/eval.py bench/cases_manual.json --root ~/code     # feature-level
 ```
 
-`--root` points at the directory holding `dataclinic`, `taskloom` and
-`repotour`. Without it, only the cases that point at this repository are
-evaluated and the rest are reported as skipped — the numbers are not silently
-computed over a smaller set.
+`--root` points at the directory holding `dataclinic` and `taskloom`. The eight
+cases marked `self` always run against this checkout, whatever the directory is
+called. Without `--root` the other two are reported as skipped — the numbers are
+never silently computed over a smaller set than the table claims.
 
 One caveat worth stating plainly: the feature-level set is annotated against a
 snapshot of each repository. Editing those repositories moves the numbers.

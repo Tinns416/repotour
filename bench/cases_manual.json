@@ -115,21 +115,21 @@
     ]
   },
   {
-    "repo": "repotour",
+    "repo": "self",
     "message": "改中文词表",
     "files": [
       "src/repotour/locate.py"
     ]
   },
   {
-    "repo": "repotour",
+    "repo": "self",
     "message": "改文件重要性的打分权重",
     "files": [
       "src/repotour/graph.py"
     ]
   },
   {
-    "repo": "repotour",
+    "repo": "self",
     "message": "加一种新的输出格式",
     "files": [
       "src/repotour/render.py",
@@ -137,35 +137,35 @@
     ]
   },
   {
-    "repo": "repotour",
+    "repo": "self",
     "message": "改入口点的识别规则",
     "files": [
       "src/repotour/graph.py"
     ]
   },
   {
-    "repo": "repotour",
+    "repo": "self",
     "message": "改跨文件调用的解析",
     "files": [
       "src/repotour/pyast.py"
     ]
   },
   {
-    "repo": "repotour",
+    "repo": "self",
     "message": "改要忽略的目录",
     "files": [
       "src/repotour/scan.py"
     ]
   },
   {
-    "repo": "repotour",
+    "repo": "self",
     "message": "改依赖关系图的生成",
     "files": [
       "src/repotour/render.py"
     ]
   },
   {
-    "repo": "repotour",
+    "repo": "self",
     "message": "改测试用的迷你仓库",
     "files": [
       "tests/conftest.py"

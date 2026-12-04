@@ -133,9 +133,14 @@ def _print_table(result: dict) -> None:
 def resolve_repo(name: str) -> Path | None:
     """Turn a case's `repo` field into a directory that exists.
 
-    Order: the literal path, then each `--root`, then this repository itself
-    (cases that point at repotour should work on a fresh clone with no setup).
+    Order: `self` (this checkout), the literal path, then each `--root`.
+    `self` exists because a clone is rarely named after the repository —
+    GitHub's tarball unpacks to `repotour-main`, so matching on the directory
+    name silently skipped the one repository that is always present.
     """
+    here = Path(__file__).resolve().parents[1]
+    if name in (".", "self", here.name):
+        return here
     p = Path(name)
     if p.is_dir():
         return p
@@ -143,9 +148,6 @@ def resolve_repo(name: str) -> Path | None:
         cand = root / name
         if cand.is_dir():
             return cand
-    here = Path(__file__).resolve().parents[1]
-    if here.name == Path(name).name:
-        return here
     return None
 
 
