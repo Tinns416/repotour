@@ -1,0 +1,86 @@
+[
+ {
+  "sha": "ed4f31b842",
+  "message": "Fix crash on a doubly parenthesized walrus as a with item (#5725)",
+  "files": [
+   "CHANGES.md",
+   "src/black/linegen.py",
+   "tests/data/cases/with_double_parenthesized_walrus.py"
+  ]
+ },
+ {
+  "sha": "2126217412",
+  "message": "Fix wrap_comprehension_in crash on a parenthesized walrus or bare yield iterable (preview) (#5726)",
+  "files": [
+   "CHANGES.md",
+   "src/black/linegen.py",
+   "tests/data/cases/preview_wrap_comprehension_in_walrus_yield.py"
+  ]
+ },
+ {
+  "sha": "c702d582c7",
+  "message": "Preserve parenthesized string operands before comparisons (#5787)",
+  "files": [
+   "CHANGES.md",
+   "src/black/trans.py",
+   "tests/data/cases/preview_long_strings__comparison_operand.py"
+  ]
+ },
+ {
+  "sha": "267bd0145d",
+  "message": "Recognize lazy imports after colons, semicolons, and backslash continuations (#5750)",
+  "files": [
+   "CHANGES.md",
+   "src/blib2to3/pgen2/tokenize.py",
+   "tests/data/cases/python315.py"
+  ]
+ },
+ {
+  "sha": "c12eeb4a16",
+  "message": "Check is_dir() once per path during file discovery (#5724)",
+  "files": [
+   "CHANGES.md",
+   "src/black/files.py"
+  ]
+ },
+ {
+  "sha": "6ba9e905e0",
+  "message": "Preserve newlines around fmt: skip in f-string and t-string fields (#5728)",
+  "files": [
+   "CHANGES.md",
+   "src/black/comments.py",
+   "tests/data/cases/fmtskip_in_fstring.py",
+   "tests/data/cases/fmtskip_in_tstring.py"
+  ]
+ },
+ {
+  "sha": "22002c6b18",
+  "message": "Fix crash when auto-discovering malformed pyproject.toml (#5785)",
+  "files": [
+   "CHANGES.md",
+   "src/black/files.py",
+   "tests/test_black.py"
+  ]
+ },
+ {
+  "sha": "a374625b35",
+  "message": "Fix crash on trailing whitespace after `# fmt: off` in a nested f-string (#5733)",
+  "files": [
+   "CHANGES.md",
+   "src/black/comments.py",
+   "tests/data/cases/fmtonoff_trailing_whitespace_in_nested_fstring.py"
+  ]
+ },
+ {
+  "sha": "70fef34317",
+  "message": "Split async function arguments before type parameter bounds (#5779)",
+  "files": [
+   "CHANGES.md",
+   "docs/the_black_code_style/future_style.md",
+   "src/black/linegen.py",
+   "src/black/mode.py",
+   "src/black/resources/black.schema.json",
+   "tests/data/cases/async_generic_argument_wrapping.py"
+  ]
+ }
+]

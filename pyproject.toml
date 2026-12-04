@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "repotour"
+version = "0.1.0"
+description = "Read an unfamiliar repository the way a senior engineer does: entry points, the core loop, and which files to touch."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Huang Haoting" }]
+keywords = ["static-analysis", "code-navigation", "onboarding", "ast", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Documentation",
+]
+# Zero runtime dependencies on purpose: this tool has to run inside a fresh
+# clone of a strange repo, where installing anything is already the problem.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+repotour = "repotour.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/repotour"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]

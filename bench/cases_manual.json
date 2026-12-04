@@ -1,0 +1,174 @@
+[
+  {
+    "repo": "dataclinic",
+    "message": "改 AI 味检测的判定规则",
+    "files": [
+      "src/dataclinic/funnel.py"
+    ]
+  },
+  {
+    "repo": "dataclinic",
+    "message": "改相似度的计算方式",
+    "files": [
+      "src/dataclinic/funnel.py"
+    ]
+  },
+  {
+    "repo": "dataclinic",
+    "message": "改 HTML 报告里漏斗图的渲染",
+    "files": [
+      "src/dataclinic/report.py"
+    ]
+  },
+  {
+    "repo": "dataclinic",
+    "message": "改命令行读取输入文件的逻辑",
+    "files": [
+      "src/dataclinic/cli.py"
+    ]
+  },
+  {
+    "repo": "dataclinic",
+    "message": "改报告结论的判定标准",
+    "files": [
+      "src/dataclinic/report.py"
+    ]
+  },
+  {
+    "repo": "dataclinic",
+    "message": "改文本归一化的规则",
+    "files": [
+      "src/dataclinic/funnel.py"
+    ]
+  },
+  {
+    "repo": "dataclinic",
+    "message": "改长度分布的统计和展示",
+    "files": [
+      "src/dataclinic/funnel.py",
+      "src/dataclinic/report.py"
+    ]
+  },
+  {
+    "repo": "dataclinic",
+    "message": "改重复文本的聚类实现",
+    "files": [
+      "src/dataclinic/funnel.py"
+    ]
+  },
+  {
+    "repo": "taskloom",
+    "message": "加一种新的故障注入方式",
+    "files": [
+      "src/taskloom/inject.py"
+    ]
+  },
+  {
+    "repo": "taskloom",
+    "message": "改租户配额的扣减逻辑",
+    "files": [
+      "src/taskloom/quota.py",
+      "src/taskloom/store.py"
+    ]
+  },
+  {
+    "repo": "taskloom",
+    "message": "改审批超时的清理",
+    "files": [
+      "src/taskloom/approvals.py"
+    ]
+  },
+  {
+    "repo": "taskloom",
+    "message": "改 worker 的重试退避",
+    "files": [
+      "src/taskloom/worker.py"
+    ]
+  },
+  {
+    "repo": "taskloom",
+    "message": "改效果日志的两阶段提交",
+    "files": [
+      "src/taskloom/effects/journal.py"
+    ]
+  },
+  {
+    "repo": "taskloom",
+    "message": "加一个新的 HTTP 接口",
+    "files": [
+      "src/taskloom/api.py"
+    ]
+  },
+  {
+    "repo": "taskloom",
+    "message": "改数据库连接和 PRAGMA 设置",
+    "files": [
+      "src/taskloom/db.py"
+    ]
+  },
+  {
+    "repo": "taskloom",
+    "message": "改 demo agent 的步骤定义",
+    "files": [
+      "src/taskloom/agents/demo.py",
+      "src/taskloom/agents/base.py"
+    ]
+  },
+  {
+    "repo": "repotour",
+    "message": "改中文词表",
+    "files": [
+      "src/repotour/locate.py"
+    ]
+  },
+  {
+    "repo": "repotour",
+    "message": "改文件重要性的打分权重",
+    "files": [
+      "src/repotour/graph.py"
+    ]
+  },
+  {
+    "repo": "repotour",
+    "message": "加一种新的输出格式",
+    "files": [
+      "src/repotour/render.py",
+      "src/repotour/cli.py"
+    ]
+  },
+  {
+    "repo": "repotour",
+    "message": "改入口点的识别规则",
+    "files": [
+      "src/repotour/graph.py"
+    ]
+  },
+  {
+    "repo": "repotour",
+    "message": "改跨文件调用的解析",
+    "files": [
+      "src/repotour/pyast.py"
+    ]
+  },
+  {
+    "repo": "repotour",
+    "message": "改要忽略的目录",
+    "files": [
+      "src/repotour/scan.py"
+    ]
+  },
+  {
+    "repo": "repotour",
+    "message": "改依赖关系图的生成",
+    "files": [
+      "src/repotour/render.py"
+    ]
+  },
+  {
+    "repo": "repotour",
+    "message": "改测试用的迷你仓库",
+    "files": [
+      "tests/conftest.py"
+    ]
+  }
+]
