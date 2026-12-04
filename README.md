@@ -115,15 +115,14 @@ $ repotour . --ask 改中文词表
 
 ## The spine
 
-```mermaid
-graph LR
-    n0["repotour/locate.py"]
-    n1["★ repotour/cli.py"]
-    n2["repotour/render.py"]
-    ...
-    n6 --> n1
-    n1 --> n5
-    n1 --> n3
+    graph LR
+        n0["repotour/locate.py"]
+        n1["★ repotour/cli.py"]
+        n2["repotour/render.py"]
+        ...
+        n6 --> n1
+        n1 --> n5
+        n1 --> n3
 
 ## Where to change what
 
